@@ -1,0 +1,41 @@
+name: example
+description: Example
+publish_to: none
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.12.2
+
+dependencies:
+  dwm:
+    git:
+      url: https://github.com/VadimMalykhin/dwm.flutter.git
+      ref: main
+  flutter:
+    sdk: flutter
+  flutter_animate: ^4.5.2
+  flutter_hooks: ^0.21.3+1
+  flutter_riverpod: ^3.3.1
+  flutter_svg: ^2.3.0
+  get_it: ^9.2.1
+  go_router: ^17.2.3
+  hooks_riverpod: ^3.3.1
+  logger: ^2.7.0
+  path_provider: ^2.1.6
+  riverpod_annotation: ^4.0.2
+  ui_widgetz:
+    path: ../
+
+dev_dependencies:
+  analyzer: ^12.0.0
+  build_runner: ^2.15.0
+  flutter_lints: ^6.0.0
+  flutter_test:
+    sdk: flutter
+  riverpod_generator: ^4.0.3
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/

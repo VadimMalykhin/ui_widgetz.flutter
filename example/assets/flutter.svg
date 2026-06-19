@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+    <defs>
+        <path id="a"
+            d="M57.683 29.535L40.456 46.763l17.227 17.233H38.002L20.769 46.763l17.233-17.228h19.681zM38.002 1.276L6.009 33.269l9.847 9.847L57.683 1.276H38.002z" />
+        <clipPath id="b">
+            <use href="#a" />
+        </clipPath>
+        <linearGradient id="c" gradientUnits="userSpaceOnUse" x1="33.478" y1="58.523" x2="40.81"
+            y2="51.191">
+            <stop offset="0" stop-color="#1a237e" stop-opacity=".4" />
+            <stop offset="1" stop-color="#1a237e" stop-opacity="0" />
+        </linearGradient>
+        <radialGradient id="d" cx="144.165" cy="23.119" r="1270.722"
+            gradientTransform="matrix(.015404 0 0 -.015404 -27.9 28.317)"
+            gradientUnits="userSpaceOnUse">
+            <stop offset="0" stop-color="#fff" stop-opacity=".1" />
+            <stop offset="1" stop-color="#fff" stop-opacity="0" />
+        </radialGradient>
+    </defs>
+    <g clip-path="url(#b)">
+        <path d="M20.775 46.763l9.847 9.853 27.061-27.081H38.002z" fill="#39cefd" />
+        <path d="M38.002 1.276h19.681L15.856 43.116 6.009 33.269z" fill="#39cefd" />
+        <path d="M30.622 56.616l7.38 7.38h19.681L40.456 46.763z" fill="#03569b" />
+        <path d="M46.64 51.852l-4.758-4.789-9.853 9.553z" fill="url(#c)" />
+        <path d="M20.774 46.76l9.848-9.848 9.848 9.848-9.848 9.848z" fill="#16b9fd" />
+    </g>
+    <path
+        d="M57.683 29.535L40.456 46.763l17.227 17.233H38.002L20.769 46.763l17.233-17.228h19.681zM38.002 1.276L6.009 33.269l9.847 9.847L57.683 1.276H38.002z"
+        fill="url(#d)" />
+</svg>

@@ -1,0 +1,22 @@
+name: ui_widgetz
+description: A collection of UI widgets for Flutter apps.
+version: 0.0.2
+repository: https://github.com/VadimMalykhin/ui_widgetz.flutter
+
+environment:
+  sdk: ^3.12.2
+  flutter: ">=3.44.2"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets

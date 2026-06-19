@@ -1,0 +1,20 @@
+include: package:flutter_lints/flutter.yaml
+
+plugins:
+  riverpod_lint: ^3.1.3
+
+analyzer:
+  exclude:
+    - build/**
+    - "**.g.dart"
+    - "**.gen.dart"
+
+formatter:
+  page_width: 100
+  trailing_commas: preserve
+
+linter:
+  rules:
+    - avoid_relative_lib_imports
+    - prefer_relative_imports
+    - prefer_single_quotes
